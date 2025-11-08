@@ -1,0 +1,43 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "about": "About Us",
+    "pricing": "Pricing",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "title": "Modernize Gym Entry with Apple & Google Wallet — No Plastic Cards.",
+    "subtitle": "Faster check-ins, lower costs, less fraud. Access+ is the smart upgrade for gyms of any size.",
+    "getStarted": "Get Started"
+  },
+  "Path": {
+    "step1": "Add Member",
+    "step2": " Member adds Pass to Wallet",
+    "step3": " Tap & enter"
+  },
+  "Benefits": {
+    "title": "Why Choose Access+?",
+    "benefit1": {
+      "title": "Seamless Experience",
+      "description": "Members can check in with a simple tap of their phone, making entry quick and hassle-free."
+    },
+    "benefit2": {
+      "title": "Cost-Effective",
+      "description": "Eliminate the need for physical cards, reducing costs associated with production and replacement."
+    },
+    "benefit3": {
+      "title": "Enhanced Security",
+      "description": "Digital passes are harder to lose or duplicate, providing a more secure access solution."
+    }
+  },
+  "Footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us",
+    "followUs": "Follow Us",
+    "mobile": "mobile",
+    "email": "email",
+    "demo": "Request a Demo"
+  }
+}
